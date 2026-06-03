@@ -1,6 +1,6 @@
 # Hi, I'm Prathmesh Wavhal 👋
 
-Software Engineer from Pune, India 🇮🇳
+Software Engineer from Pune, India
 
 ## About Me
 - 💻 Full-stack developer with 4+ years of experience
